@@ -61,12 +61,21 @@
 - 09: Model Comparison ⭐⭐⭐
 - 10: Production API ⭐⭐⭐⭐
 
-### 🎓 [Workshops (5 workshops!)](workshops/)
+### 🎓 [Workshops (10 workshops!)](workshops/)
+
+#### 💼 Practical Workshops (1-4)
 - **Workshop 1**: ตรวจจับหน้ากากอนามัย 😷
 - **Workshop 2**: นับคนในห้อง 👥
 - **Workshop 3**: Social Distancing Monitor 📏
 - **Workshop 4**: ตรวจจับความผิดปกติในโรงงาน 🏭
-- **Workshop 5**: เกมควบคุมด้วยท่าทาง 🎮 ← สนุก!
+
+#### 🎮 Game Workshops (5-10) - สนุกและเรียนรู้ไปพร้อมกัน!
+- **Workshop 5**: เกม Flappy Bird ควบคุมด้วยท่าทาง 🐦
+- **Workshop 6**: เกมงู (Snake) ควบคุมด้วยมือ 🐍
+- **Workshop 7**: กลองเสมือน (Virtual Drum) 🥁
+- **Workshop 8**: Fruit Ninja - สไลด์ผลไม้ด้วยมือ 🍎
+- **Workshop 9**: Dance Game (DDR Style) 💃
+- **Workshop 10**: AR Basketball - ยิงบาสเก็ตบอล 🏀
 
 ---
 
