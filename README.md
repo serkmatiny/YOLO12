@@ -31,35 +31,42 @@
 
 ## 📖 เนื้อหาในคู่มือนี้
 
-### 🔰 [บทที่ 1: พื้นฐาน YOLO12](docs/01-basics.md)
-- YOLO คืออะไร และทำงานอย่างไร
-- ติดตั้งและเริ่มต้นใช้งาน
-- โครงสร้างพื้นฐานของ YOLO12
-- ตัวอย่างแรก: ตรวจจับวัตถุจากภาพ
+### 🌟 เริ่มต้น
+- 📖 [บทที่ 0: แนะนำสำหรับมือใหม่](docs/00-introduction.md) - เริ่มต้นที่นี่ถ้าไม่เคยเขียนโปรแกรม!
+- 🚀 [Getting Started](GETTING_STARTED.md) - คู่มือติดตั้งและเริ่มต้นใช้งาน
+- 🎓 [Tutorial Step-by-Step](tutorials/GETTING_STARTED_TUTORIAL.md) - สอนทีละขั้นตอนสำหรับมือใหม่
 
-### 🎨 [บทที่ 2: ระดับกลาง](docs/02-intermediate.md)
-- Train โมเดลด้วยข้อมูลของคุณเอง
-- Fine-tuning สำหรับงานเฉพาะทาง
-- ปรับแต่งพารามิเตอร์ให้เหมาะสม
-- ทำงานกับวิดีโอและ Real-time Detection
+### 📚 เอกสารหลัก
+- 🔰 [บทที่ 1: พื้นฐาน](docs/01-basics.md) - YOLO คืออะไร, การติดตั้ง, ตัวอย่างแรก
+- 🎨 [บทที่ 2: ระดับกลาง](docs/02-intermediate.md) - Train โมเดลเอง, Fine-tuning
+- 🚀 [บทที่ 3: ระดับสูง](docs/03-advanced.md) - สถาปัตยกรรมลึก, Optimization
 
-### 🚀 [บทที่ 3: ระดับสูง](docs/03-advanced.md)
-- เข้าใจสถาปัตยกรรมภายในลึกซึ้ง
-- Custom Architecture และ Backbone
-- Model Optimization และ Deployment
-- Multi-task Learning และ Transfer Learning
+### 🔧 คู่มือเฉพาะทาง
+- ❓ [FAQ](docs/FAQ.md) - คำถามที่พบบ่อย
+- ⚠️ [Troubleshooting](docs/TROUBLESHOOTING.md) - แก้ปัญหาทุกแบบ
+- 💡 [Tips & Tricks](docs/TIPS_AND_TRICKS.md) - 30 เคล็ดลับเด็ด!
+- ⚡ [Performance Tuning](docs/PERFORMANCE_TUNING.md) - ปรับจูนให้เร็วสุดๆ
+- 📖 [Best Practices](docs/BEST_PRACTICES.md) - แนวทางปฏิบัติที่ดีที่สุด
+- 🏆 [Case Studies](docs/CASE_STUDIES.md) - กรณีศึกษาจากงานจริง
 
-### 💻 [ตัวอย่าง Code](examples/)
-- ตรวจจับคนใส่หน้ากาก
-- นับจำนวนรถในถนน
-- ตรวจจับท่าทาง Yoga
-- ระบบเฝ้าระวังอัจฉริยะ
+### 💻 [ตัวอย่าง Code (10 ตัวอย่าง)](examples/)
+- 01: ตรวจจับวัตถุพื้นฐาน ⭐
+- 02: Webcam Real-time ⭐
+- 03: นับวัตถุและสถิติ ⭐⭐
+- 04: Train โมเดลเอง ⭐⭐
+- 05: วิเคราะห์วิดีโอ + Heatmap ⭐⭐
+- 06: Ensemble Detection ⭐⭐⭐
+- 07: Pose Estimation ⭐⭐⭐
+- 08: Instance Segmentation ⭐⭐⭐
+- 09: Model Comparison ⭐⭐⭐
+- 10: Production API ⭐⭐⭐⭐
 
-### 🎓 [Workshops](workshops/)
-- **Workshop 1**: สร้างระบบตรวจจับหน้ากากอนามัย
-- **Workshop 2**: แอพนับจำนวนคนในห้อง
-- **Workshop 3**: ระบบเตือนระยะห่างทางสังคม
-- **Workshop 4**: ตรวจจับความผิดปกติในโรงงาน
+### 🎓 [Workshops (5 workshops!)](workshops/)
+- **Workshop 1**: ตรวจจับหน้ากากอนามัย 😷
+- **Workshop 2**: นับคนในห้อง 👥
+- **Workshop 3**: Social Distancing Monitor 📏
+- **Workshop 4**: ตรวจจับความผิดปกติในโรงงาน 🏭
+- **Workshop 5**: เกมควบคุมด้วยท่าทาง 🎮 ← สนุก!
 
 ---
 
